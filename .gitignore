@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env.bak/
+env/
+
+# Project specific
+data/*.db
+data/*.sqlite
+logs/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+# Core ETL
+pandas>=2.0.0
+numpy>=1.24.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# HTTP
+requests>=2.31.0
+
+# Dashboard
+streamlit
+plotly
+streamlit-option-menu
+
+# Advanced Analytics
+textblob
+
+# Data Quality
+great_expectations
+
+# Dev / testing
+pytest>=8.0.0
+pytest-mock>=3.12.0
+streamlit
+plotly
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+python-dotenv
+textblob
+great_expectations
+pytest
+pytest-mock
+requests
+apache-airflow
+apache-airflow-providers-postgres
+apache-airflow-providers-sqlite
